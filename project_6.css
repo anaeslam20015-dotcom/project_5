@@ -1,0 +1,73 @@
+:root {
+  --white: hsl(0, 100%, 100%);
+  --purple-100: hsl(275, 100%, 97%);
+  --purple-600: hsl(292, 16%, 49%);
+  --purple-950: hsl(292, 42%, 14%);
+
+}
+* {
+  font-family: "Work Sans", sans-serif;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(145deg, rgb(215, 213, 215), rgb(126, 2, 209));
+  /* background-image: url("images/background-pattern-desktop.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; */
+}
+.container{
+  width: 90%;
+  max-width: 700px;
+  background: var(--white);
+  display: grid;
+  border-radius: 25px;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+.container .start{
+  display: flex;
+}
+.container .start img{
+  width: 40px;
+  margin-right: 20px;
+}
+.container .start h1{
+  font-size: 55px;
+  color: var(--purple-950);
+}
+.container .all-button{
+  display: flex;
+}
+.container .img_And_b{
+  display: flex;
+  justify-content: space-between;
+}
+.container button{
+  font-size: 18px;
+  font-weight: 600;
+  background: var(--white);
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+.container button:focus{
+  color: rgb(40, 20, 59);
+}
+.container p{
+  color: rgb(122, 29, 209);
+  line-height: 1.5;
+  display: none;
+}
+.container p.change{
+  display: block;
+  
+}
+.container .fourQ{
+  margin-bottom: 30px;
+}
